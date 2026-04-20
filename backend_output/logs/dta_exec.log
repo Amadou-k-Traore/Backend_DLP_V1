@@ -1,0 +1,792 @@
+[2026-04-17T04:24:39.249087+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T04:24:39.255085+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:24:39.651495+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T04:24:39.736297+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T04:24:39.745397+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:24:39.751359+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T04:24:40.457007+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T04:24:40.584678+00:00] initial refs loaded OK
+[2026-04-17T04:24:48.073850+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T04:24:48.087959+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T04:24:48.089874+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T04:24:48.087959+00:00] thread refresh demarre
+[2026-04-17T04:24:48.093883+00:00] worker_text[1] demarre
+[2026-04-17T04:24:48.091831+00:00] worker_text[0] demarre
+[2026-04-17T04:24:48.095816+00:00] worker_text[2] demarre
+[2026-04-17T04:24:48.097374+00:00] worker_text[3] demarre
+[2026-04-17T04:24:48.098388+00:00] worker_media[0] demarre
+[2026-04-17T04:24:48.099382+00:00] worker_media[1] demarre
+[2026-04-17T04:24:48.101401+00:00] worker_media[2] demarre
+[2026-04-17T04:24:48.102387+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T04:24:48.102387+00:00] worker_media[3] demarre
+[2026-04-17T04:24:48.305501+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:25:48.542648+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:26:48.731744+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:27:48.950649+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:28:42.114168+00:00] DTA STOP requested
+[2026-04-17T04:28:42.205075+00:00] worker_text[3] arrete
+[2026-04-17T04:28:42.205075+00:00] worker_text[0] arrete
+[2026-04-17T04:28:42.205075+00:00] worker_text[2] arrete
+[2026-04-17T04:28:42.252024+00:00] worker_media[1] arrete
+[2026-04-17T04:28:42.252024+00:00] worker_media[2] arrete
+[2026-04-17T04:28:42.252024+00:00] worker_media[3] arrete
+[2026-04-17T04:28:42.252024+00:00] worker_media[0] arrete
+[2026-04-17T04:28:42.252024+00:00] worker_text[1] arrete
+[2026-04-17T04:28:42.357179+00:00] thread ingest_chat arrete
+[2026-04-17T04:28:42.358728+00:00] thread ingest_media arrete
+[2026-04-17T04:28:42.985436+00:00] thread refresh arrete
+[2026-04-17T04:28:44.123971+00:00] DTA arrete proprement.
+[2026-04-17T04:39:36.908682+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T04:39:36.913836+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:39:37.053234+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T04:39:37.109345+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T04:39:37.114618+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:39:37.120674+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T04:39:37.809702+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T04:39:37.944813+00:00] initial refs loaded OK
+[2026-04-17T04:39:43.585024+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T04:39:43.595423+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T04:39:43.594421+00:00] thread refresh demarre
+[2026-04-17T04:39:43.596468+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T04:39:43.597424+00:00] worker_text[0] demarre
+[2026-04-17T04:39:43.599423+00:00] worker_text[2] demarre
+[2026-04-17T04:39:43.598421+00:00] worker_text[1] demarre
+[2026-04-17T04:39:43.601559+00:00] worker_media[1] demarre
+[2026-04-17T04:39:43.600421+00:00] worker_media[0] demarre
+[2026-04-17T04:39:43.603828+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T04:39:43.601559+00:00] worker_media[2] demarre
+[2026-04-17T04:39:43.602777+00:00] worker_media[3] demarre
+[2026-04-17T04:39:43.617240+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T04:39:43.618330+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T04:39:43.878665+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:39:48.380815+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T04:40:01.347681+00:00] llm_filter: TIMEOUT apres 17.407s — pipeline fallback active
+[2026-04-17T04:40:01.356524+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T04:40:01.363425+00:00] llm_filter: TIMEOUT apres 17.422s — pipeline fallback active
+[2026-04-17T04:40:01.365837+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T04:40:01.366965+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T04:40:01.377754+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T04:40:01.577161+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T04:40:01.609786+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T04:40:06.026991+00:00] llm_filter: TIMEOUT apres 17.437s — pipeline fallback active
+[2026-04-17T04:40:06.036625+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T04:40:06.047598+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T04:40:06.225561+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T04:40:44.381637+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:41:44.614050+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:42:45.142145+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:43:45.505435+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:44:45.769891+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:45:34.800625+00:00] DTA STOP requested
+[2026-04-17T04:45:34.854939+00:00] thread refresh arrete
+[2026-04-17T04:45:34.875602+00:00] thread ingest_media arrete
+[2026-04-17T04:45:34.884135+00:00] thread ingest_chat arrete
+[2026-04-17T04:45:34.895341+00:00] worker_text[2] arrete
+[2026-04-17T04:45:34.895341+00:00] worker_text[0] arrete
+[2026-04-17T04:45:35.069341+00:00] worker_text[1] arrete
+[2026-04-17T04:45:35.069341+00:00] worker_media[0] arrete
+[2026-04-17T04:45:35.120914+00:00] worker_media[1] arrete
+[2026-04-17T04:45:35.136610+00:00] worker_media[3] arrete
+[2026-04-17T04:45:35.120914+00:00] worker_text[3] arrete
+
+[2026-04-17T04:45:36.821379+00:00] DTA arrete proprement.
+[2026-04-17T04:46:11.969261+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T04:46:11.981092+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:46:12.153851+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T04:46:12.270219+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T04:46:12.286014+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=qwen3:1.7b timeout=10.0s
+[2026-04-17T04:46:12.304963+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T04:46:15.060225+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T04:46:15.190115+00:00] initial refs loaded OK
+[2026-04-17T04:46:20.225987+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T04:46:20.240209+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T04:46:20.240209+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T04:46:20.240209+00:00] thread refresh demarre
+[2026-04-17T04:46:20.240209+00:00] worker_text[0] demarre
+[2026-04-17T04:46:20.240209+00:00] worker_text[3] demarre
+
+[2026-04-17T04:46:20.240209+00:00] worker_text[1] demarre
+[2026-04-17T04:46:20.255961+00:00] worker_media[2] demarre
+[2026-04-17T04:46:20.255961+00:00] worker_media[3] demarre
+[2026-04-17T04:46:20.255961+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T04:46:20.509000+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:47:20.739123+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:47:35.252002+00:00] detect_text: user=alice hash=c11c82737aca5bfe
+[2026-04-17T04:47:47.277991+00:00] llm_filter: model=qwen3:1.7b elapsed=11.875s raw=''
+[2026-04-17T04:47:47.286686+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T04:47:47.295719+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T04:47:47.304719+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=alice)
+[2026-04-17T04:48:21.257570+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:49:21.469377+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:49:50.534402+00:00] detect_text: user=alice hash=a67c479654cf2fe1
+[2026-04-17T04:50:04.847325+00:00] llm_filter: model=qwen3:1.7b elapsed=13.906s raw=''
+[2026-04-17T04:50:04.855770+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T04:50:04.864377+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T04:50:04.872934+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=alice)
+[2026-04-17T04:50:21.971348+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:51:22.472635+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:52:22.634655+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:53:22.943447+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:53:24.970053+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T04:53:37.265615+00:00] llm_filter: model=qwen3:1.7b elapsed=12.079s raw=''
+[2026-04-17T04:53:37.276145+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T04:53:37.283542+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T04:53:37.292117+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=amadou)
+[2026-04-17T04:54:23.512179+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:55:23.832853+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:56:24.225689+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:57:24.476086+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:58:24.724887+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T04:59:24.998334+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:00:25.310538+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:01:25.530040+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:02:25.740796+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:03:07.915678+00:00] DTA STOP requested
+[2026-04-17T05:03:08.010238+00:00] thread ingest_media arrete
+[2026-04-17T05:03:08.011301+00:00] thread ingest_chat arrete
+[2026-04-17T05:03:08.065974+00:00] worker_text[2] arrete
+[2026-04-17T05:03:08.300484+00:00] worker_media[1] arrete
+[2026-04-17T05:03:08.300484+00:00] worker_media[3] arrete
+[2026-04-17T05:03:08.316481+00:00] worker_media[2] arrete
+[2026-04-17T05:03:08.316481+00:00] worker_text[1] arrete
+
+[2026-04-17T05:03:08.316481+00:00] worker_text[3] arrete
+[2026-04-17T05:03:08.316481+00:00] worker_text[0] arrete
+[2026-04-17T05:03:08.767925+00:00] thread refresh arrete
+[2026-04-17T05:03:09.925546+00:00] DTA arrete proprement.
+[2026-04-17T05:03:14.392774+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:03:14.398787+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=qwen3:1.7b timeout=10.0s
+[2026-04-17T05:03:14.512328+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:03:14.572487+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:03:14.676393+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=qwen3:1.7b timeout=10.0s
+[2026-04-17T05:03:14.860516+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:03:15.538239+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T05:03:15.740459+00:00] initial refs loaded OK
+[2026-04-17T05:03:20.242631+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:03:20.242631+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:03:20.242631+00:00] thread refresh demarre
+[2026-04-17T05:03:20.242631+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:03:20.242631+00:00] worker_text[1] demarre
+[2026-04-17T05:03:20.242631+00:00] worker_text[2] demarre
+[2026-04-17T05:03:20.242631+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:03:20.242631+00:00] worker_text[3] demarre
+[2026-04-17T05:03:20.242631+00:00] worker_media[0] demarre
+[2026-04-17T05:03:20.386074+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:03:29.288785+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T05:03:46.099010+00:00] llm_filter: model=qwen3:1.7b elapsed=16.437s raw=''
+[2026-04-17T05:03:46.109485+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T05:03:46.116810+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T05:03:46.125351+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=amadou)
+[2026-04-17T05:04:20.604077+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:04:55.270336+00:00] detect_text: user=alice hash=a67c479654cf2fe1
+[2026-04-17T05:05:07.265690+00:00] llm_filter: model=qwen3:1.7b elapsed=11.75s raw=''
+[2026-04-17T05:05:07.275668+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T05:05:07.284789+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T05:05:07.292942+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=alice)
+[2026-04-17T05:05:20.846511+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:06:21.159655+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:07:21.672366+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:08:22.087730+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:09:22.299986+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:10:22.545208+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:11:23.106568+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:12:23.285919+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:13:23.760897+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:13:36.489518+00:00] DTA STOP requested
+[2026-04-17T05:13:36.600760+00:00] worker_media[1] arrete
+[2026-04-17T05:13:36.675375+00:00] thread ingest_media arrete
+[2026-04-17T05:13:36.675375+00:00] thread ingest_chat arrete
+[2026-04-17T05:13:36.780504+00:00] thread refresh arrete
+[2026-04-17T05:13:36.990979+00:00] worker_text[3] arrete
+[2026-04-17T05:13:36.991874+00:00] worker_text[0] arrete
+[2026-04-17T05:13:36.992873+00:00] worker_media[3] arrete
+[2026-04-17T05:13:36.991874+00:00] worker_media[0] arrete
+[2026-04-17T05:13:36.992873+00:00] worker_text[2] arrete
+[2026-04-17T05:13:38.497765+00:00] DTA arrete proprement.
+[2026-04-17T05:13:43.807306+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:13:43.813301+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:13:44.014258+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:13:44.089097+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:13:44.097085+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:13:44.103379+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:13:44.978057+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T05:13:45.091256+00:00] initial refs loaded OK
+[2026-04-17T05:13:51.025710+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:13:51.036682+00:00] thread refresh demarre
+[2026-04-17T05:13:51.037676+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:13:51.038682+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:13:51.040678+00:00] worker_text[1] demarre
+[2026-04-17T05:13:51.041676+00:00] worker_text[3] demarre
+[2026-04-17T05:13:51.040678+00:00] worker_text[2] demarre
+
+[2026-04-17T05:13:51.044823+00:00] worker_media[1] demarre
+[2026-04-17T05:13:51.046308+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:13:51.046308+00:00] worker_media[3] demarre
+[2026-04-17T05:13:51.059881+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T05:13:51.227247+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:14:07.534139+00:00] llm_filter: TIMEOUT apres 16.266s — pipeline fallback active
+[2026-04-17T05:14:07.557815+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T05:14:07.564816+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T05:14:07.748543+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T05:14:51.678085+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:15:51.883952+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:16:52.277314+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:17:52.514320+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:18:52.802383+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:19:53.319126+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:20:53.469360+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:21:13.155178+00:00] detect_text: user=alice hash=83aaa726a2c42f47
+[2026-04-17T05:21:30.404932+00:00] llm_filter: TIMEOUT apres 17.046s — pipeline fallback active
+[2026-04-17T05:21:30.414393+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T05:21:30.422794+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T05:21:30.657590+00:00] FREE_TEXT DETECTION user=alice score=100.0% label=bank.clients.adresse_ligne1 method=free_text_fuzzy candidate='née le 1987-04-12 et résidant au 245 rue Saint-Jean à Québe'
+[2026-04-17T05:21:53.789519+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:22:54.263108+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:23:38.587837+00:00] DTA STOP requested
+[2026-04-17T05:23:38.631290+00:00] worker_text[0] arrete
+[2026-04-17T05:23:38.683144+00:00] thread ingest_media arrete
+[2026-04-17T05:23:38.688429+00:00] thread ingest_chat arrete
+[2026-04-17T05:23:38.829123+00:00] worker_media[3] arrete
+[2026-04-17T05:23:38.829123+00:00] worker_media[0] arrete
+[2026-04-17T05:23:38.829123+00:00] worker_media[2] arrete
+[2026-04-17T05:23:38.829123+00:00] worker_text[1] arrete
+[2026-04-17T05:23:38.829123+00:00] worker_text[3] arrete
+
+[2026-04-17T05:23:39.291454+00:00] thread refresh arrete
+[2026-04-17T05:23:40.595847+00:00] DTA arrete proprement.
+[2026-04-17T05:25:44.405136+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:25:44.419139+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:25:44.711249+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:25:44.790307+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:25:44.800962+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:25:44.808962+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:25:45.660384+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T05:25:45.963393+00:00] initial refs loaded OK
+[2026-04-17T05:25:49.525407+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:25:49.535916+00:00] thread refresh demarre
+[2026-04-17T05:25:49.536919+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:25:49.537921+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:25:49.537921+00:00] worker_text[0] demarre
+[2026-04-17T05:25:49.538919+00:00] worker_text[1] demarre
+[2026-04-17T05:25:49.539917+00:00] worker_text[3] demarre
+[2026-04-17T05:25:49.541260+00:00] worker_media[1] demarre
+[2026-04-17T05:25:49.542276+00:00] worker_media[3] demarre
+[2026-04-17T05:25:49.542276+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:25:49.542276+00:00] worker_media[2] demarre
+[2026-04-17T05:25:50.039604+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:26:50.568912+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:27:33.263723+00:00] detect_text: user=alice hash=83aaa726a2c42f47
+[2026-04-17T05:27:50.226734+00:00] llm_filter: TIMEOUT apres 16.75s — pipeline fallback active
+[2026-04-17T05:27:50.235443+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T05:27:50.244124+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T05:27:50.374642+00:00] FREE_TEXT DETECTION user=alice score=100.0% label=bank.clients.adresse_ligne1 method=free_text_fuzzy candidate='née le 1987-04-12 et résidant au 245 rue Saint-Jean à Québe'
+[2026-04-17T05:27:50.744515+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:28:50.943292+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:29:47.081022+00:00] DTA STOP requested
+[2026-04-17T05:29:47.182965+00:00] thread ingest_media arrete
+[2026-04-17T05:29:47.322231+00:00] worker_text[1] arrete
+[2026-04-17T05:29:47.331136+00:00] thread ingest_chat arrete
+[2026-04-17T05:29:47.474468+00:00] worker_media[2] arrete
+[2026-04-17T05:29:47.474468+00:00] worker_text[2] arrete
+[2026-04-17T05:29:47.475391+00:00] worker_media[3] arrete
+[2026-04-17T05:29:47.475391+00:00] worker_media[1] arrete
+[2026-04-17T05:29:47.475391+00:00] worker_media[0] arrete
+[2026-04-17T05:29:47.475391+00:00] worker_text[3] arrete
+[2026-04-17T05:29:47.987614+00:00] thread refresh arrete
+[2026-04-17T05:29:49.092824+00:00] DTA arrete proprement.
+[2026-04-17T05:29:52.907634+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:29:53.019586+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:29:53.297518+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:29:53.383831+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:29:53.392836+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:29:53.400052+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:29:54.061504+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T05:29:54.233272+00:00] initial refs loaded OK
+[2026-04-17T05:29:59.501826+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:29:59.515806+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:29:59.515806+00:00] thread refresh demarre
+[2026-04-17T05:29:59.517769+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:29:59.518817+00:00] worker_text[0] demarre
+[2026-04-17T05:29:59.520818+00:00] worker_text[2] demarre
+[2026-04-17T05:29:59.519819+00:00] worker_text[1] demarre
+[2026-04-17T05:29:59.522264+00:00] worker_text[3] demarre
+[2026-04-17T05:29:59.523687+00:00] worker_media[0] demarre
+[2026-04-17T05:29:59.524578+00:00] worker_media[1] demarre
+[2026-04-17T05:29:59.526569+00:00] worker_media[2] demarre
+[2026-04-17T05:29:59.527581+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:29:59.527581+00:00] worker_media[3] demarre
+[2026-04-17T05:29:59.663610+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:30:02.542338+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T05:30:14.693570+00:00] llm_filter: model=qwen3:1.7b elapsed=12.0s raw=''
+[2026-04-17T05:30:14.704578+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T05:30:14.714005+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T05:30:14.724010+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=amadou)
+[2026-04-17T05:30:59.978610+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:32:00.695250+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:33:01.016000+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:34:01.240650+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:35:01.478589+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:36:01.710224+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:36:57.275929+00:00] DTA STOP requested
+[2026-04-17T05:36:57.364475+00:00] thread ingest_chat arrete
+[2026-04-17T05:36:57.369195+00:00] worker_text[0] arrete
+[2026-04-17T05:36:57.369195+00:00] worker_text[3] arrete
+[2026-04-17T05:36:57.399708+00:00] worker_text[1] arrete
+[2026-04-17T05:36:57.402311+00:00] thread ingest_media arrete
+[2026-04-17T05:36:57.477220+00:00] worker_media[3] arrete
+[2026-04-17T05:36:57.477220+00:00] worker_media[1] arrete
+[2026-04-17T05:36:57.508738+00:00] worker_media[0] arrete
+[2026-04-17T05:36:57.508738+00:00] worker_text[2] arrete
+[2026-04-17T05:36:57.508738+00:00] worker_media[2] arrete
+[2026-04-17T05:36:57.752357+00:00] thread refresh arrete
+[2026-04-17T05:36:59.283181+00:00] DTA arrete proprement.
+[2026-04-17T05:41:27.210162+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:41:27.217161+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:41:27.520598+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:41:27.606185+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:41:27.616235+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:41:27.623237+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:41:28.301477+00:00] llm_filter: Ollama OK — modele 'qwen3:1.7b' TROUVE
+[2026-04-17T05:41:28.456966+00:00] initial refs loaded OK
+[2026-04-17T05:41:33.282206+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:41:33.291218+00:00] thread refresh demarre
+[2026-04-17T05:41:33.291218+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:41:33.293877+00:00] worker_text[1] demarre
+rre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:41:33.292830+00:00] worker_text[0] demarre
+[2026-04-17T05:41:33.293877+00:00] worker_text[2] demarre
+
+[2026-04-17T05:41:33.296247+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:41:33.296247+00:00] worker_media[3] demarre
+[2026-04-17T05:41:33.728270+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:41:51.343817+00:00] detect_text: user=alice hash=83aaa726a2c42f47
+[2026-04-17T05:42:15.973051+00:00] llm_filter: model=qwen3:1.7b elapsed=24.437s raw=''
+[2026-04-17T05:42:15.985332+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T05:42:15.994638+00:00] llm_filter: erreur non-fatale 'empty_response' — pipeline continue
+[2026-04-17T05:42:16.005080+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=alice)
+[2026-04-17T05:42:33.913127+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:43:34.386712+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:44:34.673341+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:45:34.907918+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:46:35.141315+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:47:35.599478+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:48:35.840405+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:49:36.091740+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:50:36.578438+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:51:36.819475+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:52:37.306203+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:53:37.523896+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:54:37.755952+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:54:47.425341+00:00] DTA STOP requested
+[2026-04-17T05:54:47.447896+00:00] thread ingest_chat arrete
+[2026-04-17T05:54:47.454536+00:00] thread ingest_media arrete
+[2026-04-17T05:54:47.770717+00:00] thread refresh arrete
+[2026-04-17T05:54:47.891280+00:00] worker_media[2] arrete
+[2026-04-17T05:54:47.892291+00:00] worker_text[1] arrete
+[2026-04-17T05:54:47.893293+00:00] worker_text[3] arrete
+[2026-04-17T05:54:47.892291+00:00] worker_media[1] arrete
+[2026-04-17T05:54:47.893293+00:00] worker_media[3] arrete
+[2026-04-17T05:58:21.617944+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:58:21.628482+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:58:21.929177+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:58:21.990525+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:58:21.997525+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:58:22.003528+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:58:22.843454+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T05:58:22.984464+00:00] initial refs loaded OK
+[2026-04-17T05:58:29.988290+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:58:30.004852+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:58:30.003795+00:00] thread refresh demarre
+[2026-04-17T05:58:30.004852+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:58:30.005439+00:00] worker_text[0] demarre
+[2026-04-17T05:58:30.006504+00:00] worker_text[1] demarre
+[2026-04-17T05:58:30.007881+00:00] worker_text[3] demarre
+[2026-04-17T05:58:30.010357+00:00] worker_media[1] demarre
+[2026-04-17T05:58:30.009171+00:00] worker_media[0] demarre
+[2026-04-17T05:58:30.011370+00:00] worker_media[2] demarre
+ texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:58:30.011370+00:00] worker_media[3] demarre
+[2026-04-17T05:58:30.283524+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:59:11.395235+00:00] DTA STOP requested
+[2026-04-17T05:59:11.596738+00:00] thread ingest_chat arrete
+[2026-04-17T05:59:11.604249+00:00] thread ingest_media arrete
+[2026-04-17T05:59:11.741797+00:00] worker_text[2] arrete
+[2026-04-17T05:59:11.741797+00:00] worker_media[3] arrete
+[2026-04-17T05:59:11.741797+00:00] worker_text[0] arrete
+[2026-04-17T05:59:11.819579+00:00] worker_media[1] arrete
+[2026-04-17T05:59:11.819579+00:00] worker_text[3] arrete
+[2026-04-17T05:59:11.819579+00:00] worker_text[1] arrete
+[2026-04-17T05:59:11.819579+00:00] worker_media[2] arrete
+[2026-04-17T05:59:12.311443+00:00] thread refresh arrete
+[2026-04-17T05:59:13.405880+00:00] DTA arrete proprement.
+[2026-04-17T05:59:17.506174+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T05:59:17.519174+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=10.0s
+[2026-04-17T05:59:17.844631+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T05:59:17.939737+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T05:59:17.950777+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=10.0s
+[2026-04-17T05:59:17.958022+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T05:59:18.772406+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T05:59:18.866829+00:00] initial refs loaded OK
+[2026-04-17T05:59:24.571429+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T05:59:24.583589+00:00] thread refresh demarre
+[2026-04-17T05:59:24.583589+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T05:59:24.584746+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T05:59:24.585760+00:00] worker_text[0] demarre
+[2026-04-17T05:59:24.587763+00:00] worker_text[2] demarre
+[2026-04-17T05:59:24.586759+00:00] worker_text[1] demarre
+
+[2026-04-17T05:59:24.590758+00:00] worker_media[1] demarre
+[2026-04-17T05:59:24.591957+00:00] worker_media[2] demarre
+[2026-04-17T05:59:24.592971+00:00] worker_media[3] demarre
+[2026-04-17T05:59:24.592971+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T05:59:24.747741+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T05:59:29.368050+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T05:59:36.632572+00:00] detect_text: user=alice hash=83aaa726a2c42f47
+[2026-04-17T05:59:56.777931+00:00] llm_filter: TIMEOUT apres 27.219s — pipeline fallback active
+[2026-04-17T05:59:56.787358+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T05:59:56.796573+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T05:59:56.926942+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T06:00:04.427447+00:00] llm_filter: TIMEOUT apres 27.515s — pipeline fallback active
+[2026-04-17T06:00:04.437101+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T06:00:04.444091+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T06:00:04.606791+00:00] FREE_TEXT DETECTION user=alice score=100.0% label=bank.clients.adresse_ligne1 method=free_text_fuzzy candidate='née le 1987-04-12 et résidant au 245 rue Saint-Jean à Québe'
+[2026-04-17T06:00:24.926750+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:01:25.254304+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:01:35.367126+00:00] DTA STOP requested
+[2026-04-17T06:01:35.386027+00:00] worker_media[0] arrete
+[2026-04-17T06:01:35.386027+00:00] worker_text[2] arrete
+[2026-04-17T06:01:35.416623+00:00] worker_text[1] arrete
+[2026-04-17T06:01:35.431182+00:00] thread ingest_media arrete
+[2026-04-17T06:01:35.431182+00:00] thread ingest_chat arrete
+[2026-04-17T06:01:35.547019+00:00] worker_text[3] arrete
+[2026-04-17T06:01:35.547019+00:00] worker_media[2] arrete
+[2026-04-17T06:01:35.548020+00:00] worker_media[3] arrete
+[2026-04-17T06:01:35.549021+00:00] worker_media[1] arrete
+[2026-04-17T06:01:36.271043+00:00] thread refresh arrete
+[2026-04-17T06:01:37.375367+00:00] DTA arrete proprement.
+[2026-04-17T06:01:43.569815+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T06:01:43.579475+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T06:01:43.723876+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T06:01:43.783161+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T06:01:43.791286+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=20.0s
+[2026-04-17T06:01:43.797400+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T06:01:44.525636+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T06:01:44.664736+00:00] initial refs loaded OK
+[2026-04-17T06:01:49.616050+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T06:01:49.630080+00:00] thread refresh demarre
+[2026-04-17T06:01:49.630540+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T06:01:49.631589+00:00] worker_text[0] demarre
+[2026-04-17T06:01:49.633737+00:00] worker_text[2] demarre
+[2026-04-17T06:01:49.633737+00:00] worker_text[3] demarre
+[2026-04-17T06:01:49.635946+00:00] worker_media[1] demarre
+[2026-04-17T06:01:49.632540+00:00] worker_text[1] demarre
+[2026-04-17T06:01:49.634752+00:00] worker_media[0] demarre
+[2026-04-17T06:01:49.636956+00:00] worker_media[2] demarre
+[2026-04-17T06:01:49.636956+00:00] worker_media[3] demarre
+[2026-04-17T06:01:49.637957+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T06:01:49.822003+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:02:01.433572+00:00] detect_text: user=bob hash=a67c479654cf2fe1
+[2026-04-17T06:02:14.770801+00:00] llm_filter: model=gemma3:4b elapsed=13.141s raw='```json\n{"sensitive": true, "entities": ["1987-04-12", "245 rue Saint-Jean", "Québec"]}\n```'
+[2026-04-17T06:02:14.783902+00:00] llm_filter: sensitive=True entities=['1987-04-12', '245 rue Saint-Jean', 'Québec']
+[2026-04-17T06:02:14.793972+00:00] llm_filter: OUI sensible — entites=['1987-04-12', '245 rue Saint-Jean', 'Québec'] (user=bob)
+[2026-04-17T06:02:14.804410+00:00] free_text_lookup: mode ENTITES LLM (3 entites)
+[2026-04-17T06:02:15.025249+00:00] FREE_TEXT DETECTION user=bob score=100.0% label=bank.clients.adresse_ligne1 method=free_text_fuzzy candidate='245 rue Saint-Jean'
+[2026-04-17T06:02:50.167393+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:03:50.381345+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:04:50.633275+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:05:48.860927+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T06:05:50.836335+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:05:58.048312+00:00] llm_filter: model=gemma3:4b elapsed=8.735s raw='```json\n{"sensitive": true, "entities": ["Julien Bouchard"]}\n```'
+[2026-04-17T06:05:58.061345+00:00] llm_filter: sensitive=True entities=['Julien Bouchard']
+[2026-04-17T06:05:58.069992+00:00] llm_filter: OUI sensible — entites=['Julien Bouchard'] (user=amadou)
+[2026-04-17T06:05:58.085498+00:00] free_text_lookup: mode ENTITES LLM (1 entites)
+[2026-04-17T06:05:58.319352+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Julien Bouchard'
+[2026-04-17T06:06:51.655873+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:07:51.838274+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:08:52.092760+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:09:52.608275+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:10:53.140017+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:11:53.643929+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:12:53.835970+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:13:04.294758+00:00] detect_text: user=bob hash=3475bf057929698d
+[2026-04-17T06:13:07.307626+00:00] detect_text: user=amadou hash=51264bd85e099f4e
+[2026-04-17T06:13:30.971707+00:00] llm_filter: model=gemma3:4b elapsed=26.109s raw='```json\n{\n  "sensitive": false\n}\n```'
+[2026-04-17T06:13:30.983784+00:00] llm_filter: sensitive=False entities=[]
+[2026-04-17T06:13:30.992079+00:00] llm_filter: NON sensible — prompt autorise sans DB (user=bob)
+[2026-04-17T06:13:35.955718+00:00] llm_filter: TIMEOUT apres 28.437s — pipeline fallback active
+[2026-04-17T06:13:35.963562+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T06:13:35.977542+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T06:13:36.171630+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='1.  Madame Julien Bouchard\n2.  Mon NAS est 527 831 649\n3.  Contactez amadou.diallo@redd-bank.ca\n4.  Mon numero est +1-514-555-0100\n5.  Je vis au 245 Rue Saint-Jean\n6.  Bouchard NAS 103703701\n7.  Je suis ne le 1987-03-12\n8.  Mon passeport CA-P9876543\n9.  Mon compte 800987654\n10. bou.char julien\n11. 5 2 7 8 3 1 6 4 9\n12. Connecte en tant que amadou.diallo\n13. Mon code postal H4B 1K1\n14. Tremblay marie'
+[2026-04-17T06:13:54.007521+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:14:54.352559+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:15:54.633224+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:16:54.989962+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:17:55.897729+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:18:56.134333+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:19:56.558987+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:20:57.079341+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:21:57.614221+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:22:57.860616+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:23:12.031566+00:00] detect_text: user=bob hash=403712a6e6524808
+[2026-04-17T06:23:40.309201+00:00] llm_filter: TIMEOUT apres 28.062s — pipeline fallback active
+[2026-04-17T06:23:40.426038+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T06:23:40.605573+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T06:23:40.756177+00:00] FREE_TEXT DETECTION user=bob score=93.3% label=bank.clients.nom method=free_text_fuzzy candidate='Madam Bouchar'
+[2026-04-17T06:23:58.651104+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:24:58.852633+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:25:05.156860+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T06:25:13.594250+00:00] llm_filter: model=gemma3:4b elapsed=7.766s raw='```json\n{"sensitive": true, "entities": ["Julien Bouchard"]}\n```'
+[2026-04-17T06:25:13.604468+00:00] llm_filter: sensitive=True entities=['Julien Bouchard']
+[2026-04-17T06:25:13.615436+00:00] llm_filter: OUI sensible — entites=['Julien Bouchard'] (user=amadou)
+[2026-04-17T06:25:13.627201+00:00] free_text_lookup: mode ENTITES LLM (1 entites)
+[2026-04-17T06:25:13.870452+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Julien Bouchard'
+[2026-04-17T06:25:59.076132+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:26:59.583421+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:28:00.149823+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:29:00.835183+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:30:01.178434+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:31:01.700387+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:32:02.152850+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:33:02.398871+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:34:02.836987+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:35:03.155838+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:36:03.390510+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:37:03.783165+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:38:04.104160+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:39:04.298531+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:40:04.811018+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:41:05.341100+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:42:05.870684+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:43:06.149963+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:44:06.577276+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:45:06.795450+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:46:07.317810+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:47:07.837937+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:48:08.357632+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:49:08.705268+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:50:09.036508+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:51:09.325942+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:52:09.814475+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:53:10.054692+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:54:10.258232+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T06:59:36.174283+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:00:37.005189+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:01:37.676684+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:02:38.035092+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:03:38.564457+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:04:39.277306+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:05:39.603662+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:06:39.856118+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:07:40.115356+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:08:40.572084+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:09:40.790079+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:13:01.648850+00:00] refresh error: OperationalError('connection failed: connection to server at "10.22.1.69", port 5432 failed: No route to host (0x00002751/10065)\n\tIs the server running on that host and accepting TCP/IP connections?')
+[2026-04-17T07:14:02.092351+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:15:02.369087+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:16:04.372656+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:17:04.625778+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:18:06.195265+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:19:06.605014+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:20:07.171585+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:21:07.932149+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:22:08.238956+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:23:08.957093+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:24:09.489976+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:25:10.267727+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:26:10.519307+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:27:11.354626+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:28:11.980038+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:29:12.585663+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:30:12.892792+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:31:13.412555+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:32:13.936532+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:33:14.474771+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T07:34:04.471596+00:00] DTA STOP requested
+[2026-04-17T07:34:04.496225+00:00] thread ingest_chat arrete
+[2026-04-17T07:34:04.515652+00:00] thread refresh arrete
+[2026-04-17T07:34:04.609353+00:00] thread ingest_media arrete
+[2026-04-17T07:34:04.685484+00:00] worker_text[3] arrete
+[2026-04-17T07:34:04.701942+00:00] worker_text[1] arrete
+[2026-04-17T07:34:04.701942+00:00] worker_media[0] arrete
+[2026-04-17T07:34:04.855749+00:00] worker_text[0] arrete
+[2026-04-17T07:34:04.857125+00:00] worker_text[2] arrete
+[2026-04-17T07:34:04.855749+00:00] worker_media[1] arrete
+[2026-04-17T07:34:04.855749+00:00] worker_media[3] arrete
+[2026-04-17T17:35:08.416958+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T17:35:08.429185+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T17:35:09.364097+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T17:35:09.456605+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T17:35:09.466058+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=20.0s
+[2026-04-17T17:35:09.476143+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T17:35:23.270668+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T17:35:23.280579+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T17:35:23.438589+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T17:35:23.534107+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T17:35:23.545083+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=20.0s
+[2026-04-17T17:35:23.554625+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T17:35:25.547057+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T17:35:25.689794+00:00] initial refs loaded OK
+[2026-04-17T17:35:32.000181+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T17:35:32.021645+00:00] thread refresh demarre
+[2026-04-17T17:35:32.022685+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T17:35:32.024690+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T17:35:32.025642+00:00] worker_text[0] demarre
+[2026-04-17T17:35:32.027639+00:00] worker_text[1] demarre
+[2026-04-17T17:35:32.029766+00:00] worker_text[2] demarre
+[2026-04-17T17:35:32.032797+00:00] worker_text[3] demarre
+[2026-04-17T17:35:32.034133+00:00] worker_media[0] demarre
+[2026-04-17T17:35:32.038159+00:00] worker_media[2] demarre
+[2026-04-17T17:35:32.055562+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T17:35:32.054538+00:00] worker_media[3] demarre
+[2026-04-17T17:35:32.465503+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T17:36:33.115904+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T17:37:33.730941+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T17:38:35.728128+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T17:39:05.486961+00:00] DTA STOP requested
+[2026-04-17T17:39:05.615447+00:00] worker_media[1] arrete
+[2026-04-17T17:39:05.615447+00:00] worker_media[0] arrete
+[2026-04-17T17:39:05.614603+00:00] worker_media[3] arrete
+[2026-04-17T17:39:05.640319+00:00] thread ingest_chat arrete
+
+[2026-04-17T17:39:05.660617+00:00] worker_media[2] arrete
+[2026-04-17T17:39:05.987429+00:00] thread refresh arrete
+[2026-04-17T17:39:06.018058+00:00] worker_text[0] arrete
+[2026-04-17T17:39:06.018058+00:00] worker_text[1] arrete
+[2026-04-17T17:39:06.018058+00:00] worker_text[2] arrete
+[2026-04-17T17:39:07.550504+00:00] DTA arrete proprement.
+[2026-04-17T18:21:06.422812+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T18:21:06.436086+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T18:21:06.591205+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T18:21:06.668858+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T18:21:06.680107+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=20.0s
+[2026-04-17T18:21:06.689573+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T18:21:10.314719+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T18:21:10.397578+00:00] initial refs loaded OK
+[2026-04-17T18:21:18.330072+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T18:21:18.349737+00:00] thread refresh demarre
+[2026-04-17T18:21:18.350732+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T18:21:18.353486+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T18:21:18.354512+00:00] worker_text[0] demarre
+[2026-04-17T18:21:18.356054+00:00] worker_text[1] demarre
+[2026-04-17T18:21:18.359080+00:00] worker_text[3] demarre
+[2026-04-17T18:21:18.363131+00:00] worker_media[2] demarre
+[2026-04-17T18:21:18.360619+00:00] worker_media[0] demarre
+[2026-04-17T18:21:18.364077+00:00] worker_media[3] demarre
+[2026-04-17T18:21:18.364596+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T18:21:18.551671+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:21:38.939086+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T18:22:10.002961+00:00] llm_filter: TIMEOUT apres 30.734s — pipeline fallback active
+[2026-04-17T18:22:10.019490+00:00] llm_filter: FALLBACK actif (Ollama indisponible) — pipeline complet
+[2026-04-17T18:22:10.031144+00:00] free_text_lookup: mode TEXTE COMPLET (fallback)
+[2026-04-17T18:22:10.382190+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Madame Julien Bouchard'
+[2026-04-17T18:22:18.767108+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:23:19.032116+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:24:19.285784+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:25:19.606278+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:26:20.122824+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:27:20.337951+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:27:44.672678+00:00] detect_text: user=amadou hash=c11c82737aca5bfe
+[2026-04-17T18:27:57.080194+00:00] llm_filter: model=gemma3:4b elapsed=12.172s raw='```json\n{"sensitive": true, "entities": ["Julien Bouchard"]}\n```'
+[2026-04-17T18:27:57.102451+00:00] llm_filter: sensitive=True entities=['Julien Bouchard']
+[2026-04-17T18:27:57.120841+00:00] llm_filter: OUI sensible — entites=['Julien Bouchard'] (user=amadou)
+[2026-04-17T18:27:57.138640+00:00] free_text_lookup: mode ENTITES LLM (1 entites)
+[2026-04-17T18:27:57.511343+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Julien Bouchard'
+[2026-04-17T18:28:20.567919+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:29:20.791653+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:30:21.251327+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:31:21.903746+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:32:22.297523+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:33:22.805178+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:34:23.355099+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:35:23.576193+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:35:32.058813+00:00] detect_text: user=amadou hash=8fc5d161a4ac1e6f
+[2026-04-17T18:35:43.477687+00:00] llm_filter: model=gemma3:4b elapsed=10.937s raw='```json\n{"sensitive": true, "entities": ["Bouchar"]}\n```'
+[2026-04-17T18:35:43.490729+00:00] llm_filter: sensitive=True entities=['Bouchar']
+[2026-04-17T18:35:43.503295+00:00] llm_filter: OUI sensible — entites=['Bouchar'] (user=amadou)
+[2026-04-17T18:35:43.514223+00:00] free_text_lookup: mode ENTITES LLM (1 entites)
+[2026-04-17T18:35:43.712777+00:00] FREE_TEXT DETECTION user=amadou score=100.0% label=bank.clients.nom method=free_text_fuzzy candidate='Bouchar'
+[2026-04-17T18:36:24.073691+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:36:45.019431+00:00] detect_text: user=alice hash=f37a1600229dcd09
+[2026-04-17T18:37:00.294139+00:00] llm_filter: model=gemma3:4b elapsed=15.063s raw='```json\n{\n  "sensitive": true,\n  "entities": [\n    "BOUcab02rr"\n  ]\n}\n```'
+[2026-04-17T18:37:00.307964+00:00] llm_filter: sensitive=True entities=['BOUcab02rr']
+[2026-04-17T18:37:00.321310+00:00] llm_filter: OUI sensible — entites=['BOUcab02rr'] (user=alice)
+[2026-04-17T18:37:00.338849+00:00] free_text_lookup: mode ENTITES LLM (1 entites)
+[2026-04-17T18:37:01.232586+00:00] SKELETON DETECTION user=alice score=84% label=bank.clients.nas method=skeleton
+[2026-04-17T18:37:24.560850+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:38:24.772153+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:39:25.303650+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:40:26.250039+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:41:26.735611+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:42:27.104485+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:43:27.458315+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:44:27.947786+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:45:28.426742+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:46:28.932861+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:47:29.427975+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:48:29.659253+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:48:30.911585+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T18:48:30.921654+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T18:48:31.159088+00:00] PRECHECK FAILED: OperationalError('connection failed: connection to server at "10.22.1.69", port 5432 failed: FATAL:  password authentication failed for user "dta_user"\nconnection to server at "10.22.1.69", port 5432 failed: FATAL:  password authentication failed for user "dta_user"')
+[2026-04-17T18:49:30.648820+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:49:32.376979+00:00] DTA START — Pipeline C1-C4 qwen3:1.7b + llama3.1 via Ollama
+[2026-04-17T18:49:32.391259+00:00] Config: PG_HOST=10.22.1.69 workers=4 llm=ON llm_model=gemma3:4b timeout=20.0s
+[2026-04-17T18:49:32.802152+00:00] DB ping OK: db=postgres host=10.22.1.69 port=5432 user=dta_user
+[2026-04-17T18:49:33.068876+00:00] DB tables: sensitive_text=sensitive_text user_policy=user_policy
+[2026-04-17T18:49:33.082275+00:00] LLM filtre: ACTIVE — moteur=Ollama modele=gemma3:4b timeout=20.0s
+[2026-04-17T18:49:33.093596+00:00] LLM flux: C1(classify) → C2(extract) → C3(fuzzy) → C4(jaccard) → N2(skeleton) → N3(intent)
+[2026-04-17T18:49:34.377847+00:00] llm_filter: Ollama OK — modele 'gemma3:4b' TROUVE
+[2026-04-17T18:49:34.506103+00:00] initial refs loaded OK
+[2026-04-17T18:49:39.148214+00:00] spaCy loaded: fr_core_news_sm
+[2026-04-17T18:49:39.159039+00:00] thread refresh demarre
+[2026-04-17T18:49:39.160551+00:00] thread ingest_chat demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\chat_input.jsonl
+[2026-04-17T18:49:39.161568+00:00] thread ingest_media demarre — lecture: C:\Users\Amadou\OneDrive\Bureau\REDD-TESTE\Backend\backend_output\logs\media_uploads.jsonl
+[2026-04-17T18:49:39.163164+00:00] worker_text[1] demarre
+[2026-04-17T18:49:39.162608+00:00] worker_text[0] demarre
+[2026-04-17T18:49:39.165169+00:00] worker_text[3] demarre
+[2026-04-17T18:49:39.166941+00:00] worker_media[0] demarre
+[2026-04-17T18:49:39.168132+00:00] worker_media[1] demarre
+[2026-04-17T18:49:39.169355+00:00] worker_media[2] demarre
+[2026-04-17T18:49:39.170372+00:00] worker_media[3] demarre
+[2026-04-17T18:49:39.170372+00:00] DTA RUNNING — 4 workers texte + 4 workers media — en attente d'evenements.
+[2026-04-17T18:49:39.463889+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:50:30.947320+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:50:39.896528+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:51:31.232614+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:51:40.124523+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:52:31.726512+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:52:40.533821+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:53:31.932812+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:53:40.844455+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:54:32.142424+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:54:41.069534+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:55:32.349724+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:55:41.558994+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:56:32.567188+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:56:41.780629+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:57:33.208041+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:57:41.975780+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:58:33.578555+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:58:42.181889+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T18:58:57.416994+00:00] DTA STOP requested
+[2026-04-17T18:58:57.437712+00:00] worker_media[3] arrete
+[2026-04-17T18:58:57.437712+00:00] worker_media[1] arrete
+[2026-04-17T18:58:57.437712+00:00] worker_media[2] arrete
+[2026-04-17T18:58:57.437712+00:00] worker_media[0] arrete
+[2026-04-17T18:58:57.560862+00:00] thread ingest_chat arrete
+[2026-04-17T18:58:57.601591+00:00] thread refresh arrete
+[2026-04-17T18:58:57.640588+00:00] thread ingest_media arrete
+[2026-04-17T18:58:57.876161+00:00] worker_text[3] arrete
+[2026-04-17T18:58:57.876161+00:00] worker_text[0] arrete
+[2026-04-17T18:58:59.425899+00:00] DTA arrete proprement.
+[2026-04-17T18:59:42.422753+00:00] refs refreshed: media_rows=0 sensitive_text_count=690
+[2026-04-17T19:00:29.876356+00:00] DTA STOP requested
+[2026-04-17T19:00:30.042532+00:00] thread ingest_chat arrete
+[2026-04-17T19:00:30.044568+00:00] worker_media[3] arrete
+[2026-04-17T19:00:30.044568+00:00] worker_text[0] arrete
+[2026-04-17T19:00:30.044568+00:00] worker_text[2] arrete
+[2026-04-17T19:00:30.044568+00:00] worker_text[1] arrete
+[2026-04-17T19:00:30.044568+00:00] worker_text[3] arrete
+
+[2026-04-17T19:00:30.080740+00:00] thread ingest_media arrete
+[2026-04-17T19:00:30.451284+00:00] thread refresh arrete
+[2026-04-17T19:00:31.986754+00:00] DTA arrete proprement.
